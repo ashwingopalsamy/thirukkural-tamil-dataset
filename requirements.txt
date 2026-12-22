@@ -3,7 +3,7 @@
 pyarrow==26.0.0
 jsonschema==4.26.0
 pytest==9.2.0
-PyYAML==6.0.4
+PyYAML==6.0.5
 # Agent tools (tkcore.agent_tools, tkcore.mcp_server) and their interface tests.
 pydantic==2.14.4
 mcp==2.3.0
