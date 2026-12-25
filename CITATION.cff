@@ -13,8 +13,8 @@ authors:
     given-names: "Ashwin"
     website: "https://ashwingopalsamy.in"
     orcid: "https://orcid.org/0009-0007-2461-636X"
-repository-code: "https://github.com/ashwingopalsamy/thirukkural-tamil-dataset"
-url: "https://github.com/ashwingopalsamy/thirukkural-tamil-dataset"
+repository-code: "https://github.com/agvel-ai/thirukkural-tamil-dataset"
+url: "https://github.com/agvel-ai/thirukkural-tamil-dataset"
 abstract: >-
   The Tamil text of all 1,330 kurals of the Thirukkural (stable ids tk:0001 to tk:1330), each with
   the sources that carry it, its verification status, a sha256 of its exact text, and the ruling

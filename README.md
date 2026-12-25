@@ -62,7 +62,7 @@ For CSV, load a JSONL file with pandas and call `to_csv`.
 
 ```python
 import pandas as pd
-base = "https://raw.githubusercontent.com/ashwingopalsamy/thirukkural-tamil-dataset/main"
+base = "https://raw.githubusercontent.com/agvel-ai/thirukkural-tamil-dataset/main"
 kurals = pd.read_json(f"{base}/data/core/kurals.jsonl", lines=True)
 ```
 
@@ -209,13 +209,13 @@ The text and the English translations are [CC0-1.0](LICENSE), as are 19 of the 2
   title   = {Thirukkural Tamil Dataset},
   year    = {2026},
   version = {1.0.0},
-  url     = {https://github.com/ashwingopalsamy/thirukkural-tamil-dataset}
+  url     = {https://github.com/agvel-ai/thirukkural-tamil-dataset}
 }
 ```
 
 ## Contributing
 
-Found a letter that differs from the print? [Open a text correction](https://github.com/ashwingopalsamy/thirukkural-tamil-dataset/issues/new?template=text_correction.yml) with the page. See [CONTRIBUTING](CONTRIBUTING.md).
+Found a letter that differs from the print? [Open a text correction](https://github.com/agvel-ai/thirukkural-tamil-dataset/issues/new?template=text_correction.yml) with the page. See [CONTRIBUTING](CONTRIBUTING.md).
 
 <br>
 <p align="center"><sub>Made by <a href="https://ashwingopalsamy.in">Ashwin Gopalsamy</a> · <a href="docs/faq.md">FAQ</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="ROADMAP.md">Roadmap</a></sub></p>

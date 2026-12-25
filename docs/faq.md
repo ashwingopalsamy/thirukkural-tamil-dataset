@@ -18,7 +18,7 @@ Yes. Every table is JSON Lines (one JSON object per line) in the [`data/`](../da
 
 ```python
 import pandas as pd
-base = "https://raw.githubusercontent.com/ashwingopalsamy/thirukkural-tamil-dataset/main"
+base = "https://raw.githubusercontent.com/agvel-ai/thirukkural-tamil-dataset/main"
 pd.read_json(f"{base}/data/core/kurals.jsonl", lines=True).to_csv("kurals.csv", index=False)
 ```
 
@@ -28,7 +28,7 @@ With pandas:
 
 ```python
 import pandas as pd
-base = "https://raw.githubusercontent.com/ashwingopalsamy/thirukkural-tamil-dataset/main"
+base = "https://raw.githubusercontent.com/agvel-ai/thirukkural-tamil-dataset/main"
 kurals = pd.read_json(f"{base}/data/core/kurals.jsonl", lines=True)
 ```
 
@@ -87,4 +87,4 @@ Use [`CITATION.cff`](../CITATION.cff). To cite one kural, give its id and `text_
 
 ## How do I report a mistake?
 
-Open a [text correction](https://github.com/ashwingopalsamy/thirukkural-tamil-dataset/issues/new?template=text_correction.yml) with the kural number and the printed source: edition, page and a link to the scan. See [CONTRIBUTING](../CONTRIBUTING.md).
+Open a [text correction](https://github.com/agvel-ai/thirukkural-tamil-dataset/issues/new?template=text_correction.yml) with the kural number and the printed source: edition, page and a link to the scan. See [CONTRIBUTING](../CONTRIBUTING.md).

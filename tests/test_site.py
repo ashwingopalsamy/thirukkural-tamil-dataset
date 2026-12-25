@@ -140,7 +140,7 @@ def test_home_page_and_dataset_jsonld(pages):
     assert {"Thirukkural", "திருக்குறள்", "Tamil dataset"} <= set(ds["keywords"])
     assert ds["isBasedOn"]["sameAs"] == "https://www.wikidata.org/wiki/Q2167085"
     urls = {d["contentUrl"]: d["encodingFormat"] for d in ds["distribution"]}
-    raw = "https://raw.githubusercontent.com/ashwingopalsamy/thirukkural-tamil-dataset/main/"
+    raw = "https://raw.githubusercontent.com/agvel-ai/thirukkural-tamil-dataset/main/"
     assert urls[raw + "data/core/kurals.jsonl"] == "application/jsonl"
     assert urls[raw + "release/croissant.json"] == "application/ld+json"
     assert urls[f"{REPO}/archive/refs/heads/main.zip"] == "application/zip"

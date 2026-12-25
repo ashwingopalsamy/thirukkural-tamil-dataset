@@ -25,9 +25,9 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://thirukkural.ashwingopalsamy.in/"
-Repository = "https://github.com/ashwingopalsamy/thirukkural-tamil-dataset"
-Issues = "https://github.com/ashwingopalsamy/thirukkural-tamil-dataset/issues"
-Changelog = "https://github.com/ashwingopalsamy/thirukkural-tamil-dataset/blob/main/CHANGELOG.md"
+Repository = "https://github.com/agvel-ai/thirukkural-tamil-dataset"
+Issues = "https://github.com/agvel-ai/thirukkural-tamil-dataset/issues"
+Changelog = "https://github.com/agvel-ai/thirukkural-tamil-dataset/blob/main/CHANGELOG.md"
 
 [tool.setuptools]
 packages = ["tkcore"]

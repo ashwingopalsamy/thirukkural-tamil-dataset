@@ -9,7 +9,7 @@ Show only kural text that came from the dataset, never text from memory. Models 
 
 ## Tools
 
-`scripts/kural.py` runs the dataset's four tools from a checkout of the GitHub repository (https://github.com/ashwingopalsamy/thirukkural-tamil-dataset). Each call prints JSON.
+`scripts/kural.py` runs the dataset's four tools from a checkout of the GitHub repository (https://github.com/agvel-ai/thirukkural-tamil-dataset). Each call prints JSON.
 
 | Need | Command |
 |---|---|

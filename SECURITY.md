@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Do not report vulnerabilities in public issues. Use a private [security advisory](https://github.com/ashwingopalsamy/thirukkural-tamil-dataset/security/advisories/new).
+Do not report vulnerabilities in public issues. Use a private [security advisory](https://github.com/agvel-ai/thirukkural-tamil-dataset/security/advisories/new).
 
 Include the affected commit or version, steps to reproduce, and the impact.
 

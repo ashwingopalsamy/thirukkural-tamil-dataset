@@ -4,7 +4,7 @@
 
 A correction to a kural, a chapter name, a translation or the commentary needs a printed source.
 
-1. Open a [text correction](https://github.com/ashwingopalsamy/thirukkural-tamil-dataset/issues/new?template=text_correction.yml).
+1. Open a [text correction](https://github.com/agvel-ai/thirukkural-tamil-dataset/issues/new?template=text_correction.yml).
 2. Fill in every field:
    - **Kural number**, 1 to 1330.
    - **Table**: `kurals`, `adhikarams`, `pope1886_en`, `drew_lazarus_en`, `aiyar1916_en`, `parimelazhagar_ta` or other.
@@ -14,14 +14,14 @@ A correction to a kural, a chapter name, a translation or the commentary needs a
 
 Kural text changes only through a ruling in `provenance/ledger/adjudications.jsonl` that cites the sources and the page. The validators refuse a core that disagrees with the ledger.
 
-For bugs in the code or tables, use the [bug report](https://github.com/ashwingopalsamy/thirukkural-tamil-dataset/issues/new?template=bug_report.yml) form.
+For bugs in the code or tables, use the [bug report](https://github.com/agvel-ai/thirukkural-tamil-dataset/issues/new?template=bug_report.yml) form.
 
 ## Run the checks
 
 Python 3.11 or later.
 
 ```bash
-git clone https://github.com/ashwingopalsamy/thirukkural-tamil-dataset
+git clone https://github.com/agvel-ai/thirukkural-tamil-dataset
 cd thirukkural-tamil-dataset
 python -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
